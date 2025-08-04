@@ -1,0 +1,132 @@
+/* Ensure the body and html take up the full screen height and have a centered background image */
+body, html {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; /* Ensures the image covers the entire background */
+  overflow: hidden;
+  }
+
+  
+  
+.moto{
+  font-size: 50px;  
+  font-weight: bold;
+  text-align: center; 
+  margin-bottom: 100px;  
+  color: #f1eeee;  
+  margin-top: 0px; 
+    
+}
+
+.login-container {
+  max-width: 600px;
+  width: 100%;
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: rgba(255, 255, 255, 0.8); /* Slight transparency for the background */
+  backdrop-filter: blur(3px); /* Optional: adds blur effect to the background */
+  box-sizing: border-box;
+}
+  
+  /* Header style */
+  .login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+  }
+  
+  /* Form style */
+  .login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  /* Label style */
+  .login-container label {
+    font-size: 14px;
+    
+    margin-bottom: 8px;
+    margin-right: 15px;
+    color: #555;
+  }
+  
+ 
+  .login-container input {
+    font-family: 'Big Shoulders Stencil', sans-serif; 
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 12px;
+    border-radius: 16px;
+    border: 2px solid #296109d0;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+    width: 500px;
+  }
+  
+  /* Input focus effect */
+  .login-container input:focus {
+    border-color: #61e265;
+    outline: none;
+  }
+  
+
+  
+  /* Error message style */
+  .error-message {
+    color: red;
+    text-align: center;
+    margin-bottom: 12px;
+  }
+
+  /* From Uiverse.io by SalladShooter */ 
+.button {
+  cursor: pointer;
+  padding: 1em;
+  font-size: 1em;
+  width: 33em;
+  height: 3em;
+  aspect-ratio: 1/0.25;
+  color: white;
+  background: #212121;
+  background-size: cover;
+  background-blend-mode: overlay;
+  border-radius: 0.5em;
+  outline: 0.1em solid #353535;
+  border: 0;
+  box-shadow: 0 0 1em 1em rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+.button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 1em 0.45em rgba(0, 0, 0, 0.1);
+  background: linear-gradient(45deg, #212121, #252525);
+  background: radial-gradient(
+    circle at bottom,
+    rgba(9, 153, 9, 0.5) 10%,
+    #212121 70%
+  );
+  outline: 0;
+}
+
+.icon {
+  fill: white;
+  width: 1em;
+  aspect-ratio: 1;
+  top: 0;
+  left: 0;
+  margin: auto;
+  transform: translate(-35%, 10%);
+}
+
+  

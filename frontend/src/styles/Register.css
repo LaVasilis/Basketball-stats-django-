@@ -1,0 +1,123 @@
+.register-container {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 100%;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .register-container h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .register-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    
+  }
+  
+  .register-container input {
+    padding: 12px 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    margin-left: 15px;
+    
+  }
+  
+  .register-container input::placeholder {
+    color: #cccccc;
+  }
+  
+  .register-container input:focus {
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 0 2px #ff4655;
+  }
+  
+  .register-container label {
+    font-size: 14px;
+    text-align: center;
+    color: #f0f0f0;
+    
+    
+
+  }
+  
+  .register-container .error-message {
+    background-color: rgba(255, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+    color: #ff5e5e;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
+  .register-container button {
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(40deg, #0ce39a, #69007f, #fc0987);
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-size: 1.25em;
+    cursor: pointer;
+  }
+  
+  .register-container button span {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .register-container button::before {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    background: #6e6b6b49;
+    border-radius: 9px;
+    transition: 0.5s;
+  }
+  
+  .register-container button:hover::before {
+    opacity: 0.7;
+  }
+  
+  .register-container button::after {
+    content: "";
+    position: absolute;
+    inset: 0px;
+    background: linear-gradient(45deg, #0ce39a, #69007f, #fc0987);
+    border-radius: 9px;
+    transition: 0.5s;
+    opacity: 0;
+    filter: blur(20px);
+  }
+  
+  .register-container button:hover:after {
+    opacity: 1;
+  }
+  
+  
+  .moto {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 1px 1px 5px #000;
+    margin-bottom: 30px;
+    
+  }
+  

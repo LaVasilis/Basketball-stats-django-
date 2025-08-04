@@ -1,0 +1,48 @@
+
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 00px;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('./images/spin.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  
+    z-index: -1;
+    pointer-events: none; /* makes sure it doesn't block clicks */
+  }
+  body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    backdrop-filter: blur(10px);
+    z-index: -1;
+  }
+  
+  
+  .home-title {
+    font-size: 3.6rem;          /* Bigger text */
+    margin-top: 200px;           
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-shadow: 9px 9px 9px rgba(53, 48, 48, 0.788); 
+    letter-spacing: 4px;
+    font-family: "Teko", sans-serif;
+  }
+
+  
+ 
+  
+  
+  
+  
+
+  

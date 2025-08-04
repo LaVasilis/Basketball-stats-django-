@@ -1,0 +1,24 @@
+.footer {
+    width: 100%;
+    background-color: #0e1822;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+    /* font-family: 'Alfa Slab One', serif; */
+    border-top: 2px solid #FF4655;
+    margin-top: auto;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 250px;
+  }
+  
+  .footer a {
+    color: #FF4655;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  
